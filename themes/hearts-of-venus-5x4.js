@@ -28,6 +28,8 @@ window.SLOT_GAME_CONFIG = {
  ],
  defaults:{balance:10000,bet:50,jackpot:0,lines:20,minBet:25,maxBet:500,betStep:25,minLines:5,maxLines:20,lineStep:5,jackpotContributionRate:0,minimumJackpotContribution:0,bigWinBetMultiplier:10,lowWinBetMultiplier:3,freeSpins:0,freeSpinStartDelay:700},
  specialSymbols:{wild:'wild-demo',scatter:'venus-scatter',bonus:'bonus-demo',animatedWin:'helmet'},
+ // First-view showcase only; actual spins remain random.
+ previewInitialSymbols:{'wild-demo':6,'bonus-demo':13},
  rules:{
   targetRtpPercent:null,payoutScale:1,cols:5,rows:4,
   paylines:[[1,1,1,1,1],[0,0,0,0,0],[2,2,2,2,2],[3,3,3,3,3],[0,1,2,3,2],[3,2,1,0,1],[0,1,1,2,3],[3,2,2,1,0],[1,0,1,2,1],[2,3,2,1,2],[0,0,1,2,3],[3,3,2,1,0],[1,2,3,2,1],[2,1,0,1,2],[0,1,2,2,3],[3,2,1,1,0],[1,1,0,1,2],[2,2,3,2,1],[0,1,0,1,3],[3,2,3,2,0]],
